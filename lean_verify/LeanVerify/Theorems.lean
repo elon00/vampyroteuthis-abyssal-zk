@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms vampyroteuthis_abyssal_zk_reentrancy_blocked
+#print axioms vampyroteuthis_abyssal_zk_underpaid_rejected
+#print axioms vampyroteuthis_abyssal_zk_zero_owner_rejected
+#print axioms vampyroteuthis_abyssal_zk_mint_preserves_cap
+#print axioms vampyroteuthis_abyssal_zk_mint_conserves_supply_diff
+end LeanVerify
